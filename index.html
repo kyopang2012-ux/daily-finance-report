@@ -3,69 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>專業投資基金經理每日報告 - 2026年12月14日</title>
-</head>
-<body style="margin: 0; padding: 0; background: linear-gradient(135deg, #0a192f 0%, #172a45 50%, #1f4068 100%); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: #e6f1ff; line-height: 1.6;">
+    <title>專業投資基金經理每日報告 - 2026年12月15日</title>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #0a192f 0%, #172a45 100%);
+            --card-bg: rgba(23, 42, 69, 0.7);
+            --accent-color: #64ffda;
+            --text-main: #e6f1ff;
+            --text-muted: #8892b0;
+            --border-color: rgba(100, 255, 218, 0.15);
+        }
 
-    <div style="max-width: 1200px; margin: 40px auto; padding: 40px; background: rgba(15, 23, 42, 0.75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);">
-        
-        <!-- 標題區塊 -->
-        <header style="border-bottom: 2px solid rgba(56, 189, 248, 0.3); padding-bottom: 25px; margin-bottom: 35px; text-align: center;">
-            <div style="display: inline-block; background: rgba(56, 189, 248, 0.1); color: #38bdf8; padding: 6px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; margin-bottom: 12px; border: 1px solid rgba(56, 189, 248, 0.2);">WALL STREET DAILY INSIGHTS</div>
-            <h1 style="margin: 0; font-size: 2.2rem; font-weight: 700; color: #ffffff; letter-spacing: 0.5px;">專業投資基金經理每日報告</h1>
-            <p style="margin: 10px 0 0 0; color: #94a3b8; font-size: 1.1rem;">發布日期：2026年12月14日</p>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--primary-gradient);
+            color: var(--text-main);
+            min-height: 100vh;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding: 2rem;
+            background: var(--card-bg);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, #ffffff, var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .section {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        strong {
+            color: var(--text-main);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: rgba(10, 25, 47, 0.5);
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .advice-box {
+            background: rgba(10, 25, 47, 0.6);
+            border-left: 4px solid var(--accent-color);
+            padding: 1.2rem;
+            border-radius: 0 8px 8px 0;
+            margin-top: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>專業投資基金經理每日報告</h1>
+            <p>2026年12月15日 | 宏觀經濟與市場深度解析</p>
         </header>
 
         <!-- 區塊 A -->
-        <section style="margin-bottom: 40px; background: rgba(30, 41, 59, 0.5); padding: 30px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05);">
-            <h2 style="color: #38bdf8; font-size: 1.4rem; margin-top: 0; margin-bottom: 20px; display: flex; align-items: center;">
-                <span style="background: #38bdf8; width: 8px; height: 24px; display: inline-block; margin-right: 12px; border-radius: 4px;"></span>
-                區塊 A. 今日最新重點財經新聞與宏觀經濟概述
-            </h2>
-            <div style="color: #cbd5e1; font-size: 1.05rem;">
-                <p style="margin-bottom: 15px;">
-                    進入 2026 年 12 月中旬，全球金融市場的焦點正高度集中於供應鏈韌性、原物料價格波動以及能源市場結構性挑戰。根據最新市場情報與採購研究顯示（如 Inverto 等機構數據），企業在面對地緣政治風險與能源價格波動時，已不再將其視為偶發性干擾，而是轉化為必須長期應對的「結構性常態」。
-                </p>
-                <p style="margin: 0;">
-                    在宏觀情緒方面，美股與全球主要指數在高利率與成本壓力交織的背景下震盪整理。投資人正密切評估通膨黏性對企業毛利率的侵蝕程度。工業與醫療保健板塊的採購數位化及合規性成為資金關注的核心。整體市場情緒偏向審慎防禦，資金逐步向具備定價能力與強大供應鏈管理能力的龍頭企業靠攏。
-                </p>
-            </div>
+        <section class="section">
+            <h2>A. 今日最新重點財經新聞與市場總結分析</h2>
+            <p><strong>市場情緒與宏觀經濟概述：</strong></p>
+            <p>今日全球金融市場經歷顯著震盪。美股方面，受到最新消費者物價指數（CPI）通膨數據高於預期影響，市場對聯準會（Fed）貨幣政策轉向寬鬆的預期降溫，導致道瓊指數盤中一度大跌1,500點，標普500指數與那斯達克指數同步承壓下挫。此外，市場焦點亦高度集中於科技板塊，特別是輝達（Nvidia）執行長黃仁勳出席國會閉門聽證會的相關動態，牽動投資人對半導體監管與AI晶片需求的敏感神經。</p>
+            <p>在亞太與港A股市場方面，整體流動性受到外部美股重挫與美元走強的雙重夾擊，投資人情緒轉趨審慎。資金明顯由高風險成長股流向防禦型資產與防守板塊。整體而言，目前宏觀環境處於「高通膨黏性」與「地緣政治/政策監管變數」交織的關鍵十字路口，市場波動率（VIX）顯著攀升，操作難度加大。</p>
         </section>
 
         <!-- 區塊 B -->
-        <section style="margin-bottom: 40px; background: rgba(30, 41, 59, 0.5); padding: 30px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05);">
-            <h2 style="color: #38bdf8; font-size: 1.4rem; margin-top: 0; margin-bottom: 20px; display: flex; align-items: center;">
-                <span style="background: #38bdf8; width: 8px; height: 24px; display: inline-block; margin-right: 12px; border-radius: 4px;"></span>
-                區塊 B. 重點財經新聞、經濟數據與重要會議追蹤
-            </h2>
-            <div style="overflow-x: auto;">
-                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem;">
+        <section class="section">
+            <h2>B. 重點財經新聞、經濟數據與重要會議 (港股及美股)</h2>
+            <div class="table-container">
+                <table>
                     <thead>
-                        <tr style="border-bottom: 2px solid rgba(56, 189, 248, 0.3); color: #38bdf8;">
-                            <th style="padding: 14px; width: 15%;">時間</th>
-                            <th style="padding: 14px; width: 12%;">市場</th>
-                            <th style="padding: 14px; width: 38%;">新聞/數據/會議內容</th>
-                            <th style="padding: 14px; width: 35%;">影響 (基金經理點評)</th>
+                        <tr>
+                            <th>時間</th>
+                            <th>市場</th>
+                            <th>新聞/數據/會議內容</th>
+                            <th>影響 (基金經理點評)</th>
                         </tr>
                     </thead>
-                    <tbody style="color: #cbd5e1;">
-                        <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
-                            <td style="padding: 14px; font-weight: 500;">全天候監控</td>
-                            <td style="padding: 14px;"><span style="background: rgba(59, 130, 246, 0.2); color: #60a5fa; padding: 3px 8px; border-radius: 4px; font-size: 0.85rem;">美股/全球</span></td>
-                            <td style="padding: 14px;">全球供應鏈與原物料研究報告指出，2026年採購風險與能源價格波動已成結構性常態。</td>
-                            <td style="padding: 14px; color: #94a3b8;">製造與消費品企業面臨原料成本上升壓力，建議減碼缺乏轉嫁成本能力的下游企業。</td>
-                        </tr>
-                        <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
-                            <td style="padding: 14px; font-weight: 500;">即時更新</td>
-                            <td style="padding: 14px;"><span style="background: rgba(16, 185, 129, 0.2); color: #34d399; padding: 3px 8px; border-radius: 4px; font-size: 0.85rem;">美股</span></td>
-                            <td style="padding: 14px;">CNBC與MarketWatch市場全景顯示指數與大宗商品期貨高檔震盪。</td>
-                            <td style="padding: 14px; color: #94a3b8;">市場觀望情緒濃厚，短線缺乏單邊突破動能，建議維持動態平衡配置。</td>
+                    <tbody>
+                        <tr>
+                            <td>即時 / 盤中</td>
+                            <td>美股</td>
+                            <td>CPI通膨數據出爐高於市場預期，引發聯準會維持高利率更久的憂慮。</td>
+                            <td><strong>利空打擊：</strong>道瓊指數大跌1,500點，科技股重挫。短線估值修復壓力劇烈，債券收益率震盪上行。</td>
                         </tr>
                         <tr>
-                            <td style="padding: 14px; font-weight: 500;">定期追蹤</td>
-                            <td style="padding: 14px;"><span style="background: rgba(239, 68, 68, 0.2); color: #f87171; padding: 3px 8px; border-radius: 4px; font-size: 0.85rem;">港股/A股</span></td>
-                            <td style="padding: 14px;">亞洲區塊供應鏈與醫療、工業採購趨勢年會及數據發布。</td>
-                            <td style="padding: 14px; color: #94a3b8;">數位化轉型與合規性高的醫療及工業標的展現較強抗跌性，可擇優布局。</td>
+                            <td>近期</td>
+                            <td>美股</td>
+                            <td>輝達（Nvidia）執行長黃仁勳出席美國國會閉門聽證會。</td>
+                            <td><strong>政策風險：</strong>市場高度關注半導體出口管制及AI產業鏈監管動向，半導體類股波動加劇。</td>
+                        </tr>
+                        <tr>
+                            <td>即時</td>
+                            <td>全球/港美</td>
+                            <td>Yahoo Finance / MarketWatch / CNBC 等主流財經媒體實時追蹤大盤拋售潮。</td>
+                            <td><strong>情緒宣洩：</strong>恐慌情緒在散戶與量化基金間蔓延，非理性拋售可能創造超跌優質股的佈局契機。</td>
                         </tr>
                     </tbody>
                 </table>
@@ -73,52 +190,36 @@
         </section>
 
         <!-- 區塊 C -->
-        <section style="margin-bottom: 40px; background: rgba(30, 41, 59, 0.5); padding: 30px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05);">
-            <h2 style="color: #38bdf8; font-size: 1.4rem; margin-top: 0; margin-bottom: 20px; display: flex; align-items: center;">
-                <span style="background: #38bdf8; width: 8px; height: 24px; display: inline-block; margin-right: 12px; border-radius: 4px;"></span>
-                區塊 C. 2026年12月港美股重點業績與市場預期
-            </h2>
-            <div style="color: #cbd5e1;">
-                <p style="margin-bottom: 15px;">
-                    踏入 2026 年 12 月份，雖然正值傳統財報空窗期與年底假期交替，但市場正聚焦於第四季的營收預警以及各產業龍頭對於 2027 年的指引（Guidance）：
-                </p>
-                <ul style="margin: 0; padding-left: 20px; line-height: 1.8;">
-                    <li><strong style="color: #ffffff;">美股重點觀察：</strong> 大型醫療保健、消費品與工業製造巨頭陸續釋出採購成本與供應鏈韌性評估報告。市場預期，受原料與能源價格結構性波動影響，具備高毛利與供應鏈定價權的企業（如大型醫療科技與高效數位化工業公司）將優於大盤預期。</li>
-                    <li><strong style="color: #ffffff;">港股及中概股重點觀察：</strong> 港股市場本月焦點在於內需消費股及供應鏈相關企業的年終庫存去化表現。基金經理預期，受終端需求復甦節奏影響，業績分化將極為嚴重，資金將高度集中於基本面扎實、現金流充沛的高股息與科技創新龍頭。</li>
+        <section class="section">
+            <h2>C. 2026年12月重點港美股業績預告</h2>
+            <p>隨著2026年12月份進入尾聲，各大企業即將迎來第四季尾段與全年業績的總結期。基金經理對本月重點業績的展望如下：</p>
+            <ul>
+                <li><strong>美股大型科技股（如 Microsoft, Apple, Nvidia）：</strong>市場預期在AI基礎設施資本支出強勁的帶動下，營收有望符合或微幅超越預期，但投資人將更關注毛利率表現及2027年資本支出指引是否因高利率環境而放緩。</li>
+                <li><strong>港股大型互聯網與藍籌股（如騰訊、阿里巴巴、美團）：</strong>12月業績期前夕，市場預期受國內消費復甦步調溫和影響，業績成長將維持結構性分化，降本增效成果仍是財報亮點，但宏觀需求復甦進度將決定估值上限。</li>
+                <li><strong>傳統金融與能源板塊：</strong>在高利率維持較長時間的背景下，淨利差表現將持續成為財報關注重點，市場預期大型銀行與能源企業配息政策維持穩定。</li>
+            </ul>
+        </section>
+
+        <!-- 區塊 D -->
+        <section class="section">
+            <h2>D. 新聞來源追蹤與基金經理操作建議</h2>
+            <p><strong>今日核心資訊來源媒體：</strong>綜合監控 <strong>Bloomberg、Reuters、WSJ、CNBC、MarketWatch、Yahoo Finance</strong> 等國際一線財經媒體之即時報導，確保捕捉宏觀通膨數據與重量級企業高管動向。</p>
+            
+            <div class="advice-box">
+                <h3 style="color: var(--accent-color); margin-bottom: 0.5rem;">具體可執行操作策略 (Actionable Advice)</h3>
+                <br>
+                <ul>
+                    <li><strong>嚴控倉位與現金為王：</strong>鑑於道瓊大跌1,500點及CPI數據帶來之通膨黏性壓力，建議將整體權益類資產倉位降至防禦水準（建議保留 25%-30% 現金或短天期美債），應對可能延續的震盪。</li>
+                    <li><strong>美股應對策略：</strong>暫緩盲目左側抄底大型科技成長股，等待市場恐慌情緒充分釋放、VIX指數回落或技術面出現明確築底訊號後，再分批承接具備強勁自由現金流與AI護城河的巨頭（如 NVIDIA、Microsoft）。</li>
+                    <li><strong>港股與A股應對策略：</strong>港股維持高股息防禦策略，重點配置電信、能源等高現金殖利率標的以對抗波動；成長型科技股保持觀望，等待國內更多具體財政與貨幣刺激政策落地。</li>
+                    <li><strong>避險建議：</strong>利用黃金或美元指數作為資產配置的避險錨，同時適度配置選擇權策略（如買入指數 Put 選擇權）來鎖定現貨組合的下檔風險。</li>
                 </ul>
             </div>
         </section>
 
-        <!-- 區塊 D -->
-        <section style="background: rgba(30, 41, 59, 0.5); padding: 30px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05);">
-            <h2 style="color: #38bdf8; font-size: 1.4rem; margin-top: 0; margin-bottom: 20px; display: flex; align-items: center;">
-                <span style="background: #38bdf8; width: 8px; height: 24px; display: inline-block; margin-right: 12px; border-radius: 4px;"></span>
-                區塊 D. 重點新聞來源追蹤與基金經理操作建議
-            </h2>
-            
-            <div style="margin-bottom: 25px;">
-                <h3 style="color: #ffffff; font-size: 1.1rem; margin-bottom: 10px;">主要資訊來源媒體追蹤</h3>
-                <p style="color: #cbd5e1; margin: 0; font-size: 0.95rem;">
-                    本報告綜合參考了 <strong style="color: #38bdf8;">CNBC</strong>、<strong style="color: #38bdf8;">MarketWatch</strong>、<strong style="color: #38bdf8;">Yahoo Finance</strong> 以及全球供應鏈與經濟研究專業渠道（如 Inverto CPO 相關研究）之即時數據與深度觀點。
-                </p>
-            </div>
-
-            <div style="background: rgba(56, 189, 248, 0.05); border-left: 4px solid #38bdf8; padding: 20px; border-radius: 0 8px 8px 0;">
-                <h3 style="color: #38bdf8; font-size: 1.1rem; margin-top: 0; margin-bottom: 12px;">💡 基金經理人具體操作策略與避險建議 (Actionable Advice)</h3>
-                <ol style="margin: 0; padding-left: 20px; color: #cbd5e1; line-height: 1.8;">
-                    <li><strong style="color: #ffffff;">採取防禦與彈性並重的配置：</strong> 鑒於原物料與能源採購面臨結構性挑戰，建議調降對成本敏感度高、毛利率脆弱的下游製造與消費類股持倉比例。</li>
-                    <li><strong style="color: #ffffff;">聚焦供應鏈韌性與數位化受惠者：</strong> 增持具備強大供應鏈管理能力、數位化採購優勢及高度合規性的工業與醫療保健板塊龍頭。</li>
-                    <li><strong style="color: #ffffff;">嚴控現金水位與風險對沖：</strong> 年底假期前夕市場流動性可能收斂，建議投資組合保持 15% 至 20% 的現金水位，並利用指數選擇權或期貨進行短線下檔避險，以防範突發性宏觀數據或地緣政治消息引發的波動。</li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- 頁尾 -->
-        <footer style="margin-top: 35px; text-align: center; color: #64748b; font-size: 0.85rem; border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 20px;">
-            <p style="margin: 0;">本報告僅供專業投資人參考，不構成任何投資買賣要約。華爾街投資基金版權所有 © 2026。</p>
+        <footer>
+            <p>&copy; 2026 華爾街專業投資基金經理研究團隊. 本報告僅供專業機構參考，不構成絕對之投資買賣建議。</p>
         </footer>
-
     </div>
-
 </body>
 </html>
