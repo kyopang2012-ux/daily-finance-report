@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>專業投資基金經理每日報告 - 2026年12月17日</title>
+    <title>專業投資基金經理每日報告 - 2026年12月18日</title>
     <style>
         :root {
-            --primary-gradient: linear-gradient(135deg, #0a192f 0%, #172a45 100%);
-            --card-bg: rgba(23, 42, 69, 0.7);
-            --border-color: rgba(100, 255, 218, 0.15);
-            --text-main: #e6f1ff;
-            --text-muted: #8892b0;
-            --accent-color: #64ffda;
-            --accent-blue: #79b8ff;
+            --primary-gradient: linear-gradient(135deg, #0a192f 0%, #172a45 50%, #1e3a8a 100%);
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-color: #38bdf8;
+            --accent-gold: #fbbf24;
+            --table-header: rgba(30, 58, 138, 0.6);
         }
 
         * {
@@ -24,10 +25,10 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             background: var(--primary-gradient);
-            color: var(--text-main);
+            color: var(--text-primary);
             min-height: 100vh;
-            padding: 30px 15px;
             line-height: 1.6;
+            padding: 40px 20px;
         }
 
         .container {
@@ -35,214 +36,338 @@
             margin: 0 auto;
         }
 
-        header {
+        /* 標題區塊 */
+        .header-section {
             text-align: center;
             margin-bottom: 40px;
             padding: 30px;
             background: var(--card-bg);
-            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
             border-radius: 16px;
-            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
         }
 
-        header h1 {
+        .header-section h1 {
             font-size: 2.2rem;
-            color: var(--accent-color);
-            margin-bottom: 10px;
             font-weight: 700;
-            letter-spacing: 1px;
+            background: linear-gradient(to right, #60a5fa, #38bdf8, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
         }
 
-        header p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
+        .header-section .date-badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            border: 1px solid rgba(56, 189, 248, 0.3);
         }
 
-        .section {
+        /* 通用卡片區塊 */
+        .report-section {
             background: var(--card-bg);
-            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
             border-radius: 16px;
-            border: 1px solid var(--border-color);
             padding: 30px;
             margin-bottom: 30px;
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
         }
 
-        .section h2 {
-            font-size: 1.5rem;
-            color: var(--accent-blue);
+        .report-section:hover {
+            border-color: rgba(56, 189, 248, 0.3);
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: var(--accent-color);
             margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid var(--border-color);
             display: flex;
             align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 12px;
         }
 
-        p, li {
-            color: var(--text-main);
-            margin-bottom: 12px;
-            font-size: 1.02rem;
+        /* 區塊 A 內文 */
+        .market-overview p {
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            font-size: 1.05rem;
         }
 
-        ul {
-            padding-left: 20px;
+        .market-overview p strong {
+            color: var(--text-primary);
         }
 
+        /* 區塊 B 表格設計 */
         .table-container {
-            width: 100%;
             overflow-x: auto;
-            margin-top: 15px;
-            border-radius: 12px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
             text-align: left;
-            background: rgba(10, 25, 47, 0.5);
+            margin-top: 10px;
         }
 
         th, td {
-            padding: 16px;
-            border-bottom: 1px solid var(--border-color);
+            padding: 15px;
+            border-bottom: 1px solid var(--card-border);
         }
 
         th {
-            background-color: rgba(23, 42, 69, 0.9);
+            background-color: var(--table-header);
             color: var(--accent-color);
             font-weight: 600;
+            font-size: 0.95rem;
             text-transform: uppercase;
-            font-size: 0.85rem;
             letter-spacing: 0.5px;
         }
 
-        tr:hover td {
-            background-color: rgba(100, 255, 218, 0.03);
-        }
-
         td {
+            color: var(--text-secondary);
             font-size: 0.95rem;
         }
 
-        .badge {
+        td:first-child {
+            white-space: nowrap;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .market-tag {
             display: inline-block;
             padding: 4px 10px;
             border-radius: 6px;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             font-weight: 600;
         }
 
-        .badge-us {
-            background-color: rgba(121, 184, 255, 0.15);
-            color: var(--accent-blue);
+        .tag-us {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            border: 1px solid rgba(59, 130, 246, 0.4);
         }
 
-        .badge-hk {
-            background-color: rgba(100, 255, 218, 0.15);
-            color: var(--accent-color);
+        .tag-hk {
+            background: rgba(239, 68, 68, 0.2);
+            color: #f87171;
+            border: 1px solid rgba(239, 68, 68, 0.4);
         }
 
-        .highlight-box {
-            background: rgba(10, 25, 47, 0.6);
+        /* 區塊 C 業績清單 */
+        .earnings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .earnings-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .earnings-card h3 {
+            font-size: 1.1rem;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .earnings-card .expect {
+            font-size: 0.9rem;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+        }
+
+        .earnings-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        /* 區塊 D 新聞來源與操作建議 */
+        .sources-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .source-badge {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--card-border);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        .advice-box {
+            background: rgba(56, 189, 248, 0.05);
             border-left: 4px solid var(--accent-color);
             padding: 20px;
             border-radius: 0 12px 12px 0;
-            margin-top: 15px;
         }
 
-        footer {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-top: 40px;
-            padding: 20px;
+        .advice-box h4 {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .advice-box ul {
+            list-style-type: none;
+        }
+
+        .advice-box li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+        }
+
+        .advice-box li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 15px 10px;
+            }
+            .header-section h1 {
+                font-size: 1.7rem;
+            }
+            .report-section {
+                padding: 20px;
+            }
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <header>
-        <h1>專業投資基金經理每日報告</h1>
-        <p>報告日期：2026年12月17日 | 首席投資總監 (CIO) 辦公室發布</p>
-    </header>
+    <div class="container">
+        <!-- 標題區塊 -->
+        <div class="header-section">
+            <h1>專業投資基金經理每日報告</h1>
+            <div class="date-badge">2026年12月18日</div>
+        </div>
 
-    <!-- 區塊 A -->
-    <div class="section">
-        <h2>A. 今日最新重點財經新聞與市場總結分析</h2>
-        <p>今日全球金融市場面臨顯著的壓力和情緒轉變。美股市場方面，三大指數（道瓊工業指數、標普500指數與那斯達克指數）普遍遭遇下行賣壓，道瓊指數甚至面臨吐回2026年度以來多數漲幅的窘境。市場情緒正籠罩在對聯準會（Fed）貨幣政策的恐慌與對未來利率路徑的焦慮之中（Fed Angst）。</p>
-        <p>從宏觀經濟與微觀動態來看，投資人正密切評估最新公佈的批發通膨數據以及企業盈利表現（如Oracle等科技企業的財報指引）。科技股巨頭如輝達（Nvidia）股價走弱，直接拖累了納斯達克的整體表現。整體市場情緒偏向防禦與觀望，流動性收緊的預期正逐步侵蝕高估值成長股的防線。</p>
-    </div>
+        <!-- 區塊 A -->
+        <div class="report-section">
+            <h2 class="section-title">📊 區塊 A：今日最新重點財經新聞與宏觀總結</h2>
+            <div class="market-overview">
+                <p><strong>市場情緒概述：</strong> 進入2026年12月中旬，全球資本市場正籠罩在「聯準會恐懼症（Fed angst）」與企業獲利預期的多空交織之中。美股市場近期遭遇明顯回調，道瓊指數甚至面臨吐回全年漲幅的壓力，標普500指數與那斯達克指數同步承壓，主要受到科技巨頭（如輝達等）股價回檔以及市場對批發通膨數據、Oracle財報表現的深度消化所牽動。</p>
+                <p><strong>宏觀經濟與區域表現：</strong> 美國方面，投資人高度關注聯準會後續的利率動向與宏觀經濟韌性，高利率環境對高估值成長股的擠壓效應持續發酵。相較之下，亞太與大中華市場展現出不同的結構性機會，中國與香港市場在政策面加持與特定題材（如端側AI概念股廣和通漲停、小核酸藥物出海大單、創新藥ETF放量修復）帶動下，局部資金活躍度顯著提升，呈現獨立於美股震盪的韌性結構。</p>
+            </div>
+        </div>
 
-    <!-- 區塊 B -->
-    <div class="section">
-        <h2>B. 重點財經新聞、經濟數據與會議內容 (港股及美股)</h2>
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>時間</th>
-                        <th>市場</th>
-                        <th>新聞 / 數據 / 會議內容</th>
-                        <th>影響 (基金經理點評)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2026-12-17 (盤前)</td>
-                        <td><span class="badge badge-us">美股</span></td>
-                        <td>美股三大指數走低，道瓊指數吐回2026年部分漲幅，輝達（Nvidia）股價下跌，市場深陷聯準會政策憂慮。</td>
-                        <td>科技股估值面臨修正，資金有由成長股轉向防禦型資產的跡象，短期波動率（VIX）顯著攀升。</td>
-                    </tr>
-                    <tr>
-                        <td>2026-12-16 / 17</td>
-                        <td><span class="badge badge-us">美股</span></td>
-                        <td>市場消化最新批發通膨數據以及甲骨文（Oracle）等核心企業財報表現。</td>
-                        <td>通膨黏性超預期，強化了市場對央行維持高利率更長時間的擔憂，直接壓抑本益比（P/E Ratio）。</td>
-                    </tr>
-                    <tr>
-                        <td>2026-12-17 (日常)</td>
-                        <td><span class="badge badge-hk">港股 / A股</span></td>
-                        <td>受外圍美股科技股回檔及宏觀流動性預期審慎影響，港股與A股市場維持震盪整理格局，投資人交投意願偏向保守。</td>
-                        <td>港股受外資情緒牽連，缺乏獨立上攻動能，需等待更多內地政策落地及年底結算前的資金面明朗化。</td>
-                    </tr>
-                </tbody>
-            </table>
+        <!-- 區塊 B -->
+        <div class="report-section">
+            <h2 class="section-title">🗓️ 區塊 B：最新重點財經新聞、經濟數據與重要會議 (港股及美股)</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>時間</th>
+                            <th>市場</th>
+                            <th>新聞 / 數據 / 會議內容</th>
+                            <th>影響 (基金經理點評)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>盤中實時</td>
+                            <td><span class="market-tag tag-us">美股</span></td>
+                            <td>道瓊指數承壓吐回全年漲幅，標普500與那斯達克指數隨科技股（輝達下跌）走弱，市場壟罩聯準會焦慮情緒。</td>
+                            <td>顯示高估值科技股面臨年底資金結帳與降息預期降溫的雙重壓力，短期修正風險加大，建議降低短線投機部位。</td>
+                        </tr>
+                        <tr>
+                            <td>盤中實時</td>
+                            <td><span class="market-tag tag-us">美股</span></td>
+                            <td>市場深入消化 Oracle（甲骨文）最新財報數據與美國最新批發通膨數據。</td>
+                            <td>企業雲端與AI資本支出回報率受檢視，通膨數據黏性牽動聯準會12月至明年初的政策走向，債市波動傳導至股市。</td>
+                        </tr>
+                        <tr>
+                            <td>早盤快訊</td>
+                            <td><span class="market-tag tag-hk">港股/A股</span></td>
+                            <td>端側AI概念股廣和通（300638.SZ）高開並在開盤5分鐘內極速封漲停；創新藥板塊（如港股通創新药ETF華宝）放量收復半年線。</td>
+                            <td>顯示政策定調下，資金正高度聚焦具備產業落地實質進展的科技與生醫板塊，結構性賺錢效應依舊強烈。</td>
+                        </tr>
+                        <tr>
+                            <td>產業動態</td>
+                            <td><span class="market-tag tag-hk">港股</span></td>
+                            <td>市場迎來高達44億美元的小核酸藥物出海大單，生技醫療板塊利好頻傳。</td>
+                            <td>中國創新藥研發實力持續獲得國際大廠認可，板塊估值修復行情有望延續，建議關注臨床數據催化窗口。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 區塊 C -->
+        <div class="report-section">
+            <h2 class="section-title">🎯 區塊 C：2026年12月 重點港美股業績預覽與市場預期</h2>
+            <div class="earnings-grid">
+                <div class="earnings-card">
+                    <h3>美股科技巨頭與軟體股 <span style="font-size:0.8rem; color:var(--text-secondary);">美股</span></h3>
+                    <div class="expect">市場預期：審慎 / 關注AI變現率</div>
+                    <p>隨著Oracle等先行指標財報落地，市場對於大型企業在AI與雲端基礎設施上的資本支出轉化為實際營收的速度高度敏感，任何財測不如預期都將引發科技股板塊的震盪調整。</p>
+                </div>
+                <div class="earnings-card">
+                    <h3>港股創新藥與生物科技股 <span style="font-size:0.8rem; color:var(--text-secondary);">港股</span></h3>
+                    <div class="expect">市場預期：樂觀 / 授權與臨床數據驅動</div>
+                    <p>12月進入密集臨床數據披露期，配合近期大額海外授權（BD）訂單頻傳，市場對具備全球化出海能力的生技企業給予更高的溢價預期。</p>
+                </div>
+                <div class="earnings-card">
+                    <h3>高端製造與端側AI概念 <span style="font-size:0.8rem; color:var(--text-secondary);">A股/港股</span></h3>
+                    <div class="expect">市場預期：高度活躍 / 題材落地</div>
+                    <p>硬體端側AI滲透率加速，市場正從早期的純概念炒作轉向檢視Q4及明年度訂單能見度，業績超預期的個股將享有強勁的估值彈性。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 區塊 D -->
+        <div class="report-section">
+            <h2 class="section-title">💡 區塊 D：重點新聞來源追蹤與基金經理操作建議</h2>
+            
+            <p style="color: var(--text-secondary); margin-bottom: 12px; font-size: 0.95rem;">今日重點參考與影響市場情緒之主流財經媒體來源：</p>
+            <div class="sources-list">
+                <span class="source-badge">Bloomberg</span>
+                <span class="source-badge">Reuters</span>
+                <span class="source-badge">WSJ</span>
+                <span class="source-badge">CNBC</span>
+                <span class="source-badge">FT</span>
+                <span class="source-badge">AAStocks</span>
+                <span class="source-badge">新浪財經</span>
+                <span class="source-badge">智通財經</span>
+            </div>
+
+            <div class="advice-box">
+                <h4>基金經理人今日具體可執行策略與避險建議：</h4>
+                <ul>
+                    <li><strong>美股防禦配置：</strong> 鑒於美股面臨聯準會焦慮與科技股回檔壓力，建議短線降低高本益比、無盈利純題材之成長股權重，並適度增加防禦型類股（如醫療保健、必需消費品）或提高現金部位，靜待拉回尋找低接優質AI硬體與半導體龍頭的機會。</li>
+                    <li><strong>港股與A股節奏掌握：</strong> 港股及A股呈現「輕指數、重個股」格局。建議聚焦具備實質基本面支撐、政策紅利明確的板塊，如「創新藥（憑藉出海大單與臨床數據窗口）」及「端側AI硬體供應鏈」，採取拉回分批佈局策略，不宜盲目追高。</li>
+                    <li><strong>風險與避險管理：</strong> 年底將至，機構法人面臨結帳與獲利了結壓力，市場流動性可能出現季節性緊縮。建議嚴格控制整體投資組合的槓桿比例，並利用指數期權或反向ETF進行短期下檔風險對沖。</li>
+                </ul>
+            </div>
         </div>
     </div>
-
-    <!-- 區塊 C -->
-    <div class="section">
-        <h2>C. 2026年12月港股及美股業績展望</h2>
-        <p>進入2026年12月的中下旬，市場目光除了聚焦於總體經濟數據與央行動向外，企業的第四季業績預期與全年財測修正亦是關鍵焦點：</p>
-        <ul>
-            <li><strong>美股焦點（科技與零售巨頭）：</strong> 隨著Oracle等企業財報陸續出爐，市場正嚴格檢視企業在AI基礎設施上的資本支出回報率（ROI）。分析師預期，若大型科技股（如Nvidia、Microsoft等）的財測無法超越極高的市場共識，美股可能在年底面臨進一步的獲利了結賣壓。</li>
-            <li><strong>港股焦點（藍籌與新經濟股）：</strong> 12月為港股機構投資人進行年度績效鎖定（Window Dressing）的重要時期。重磅科網股與內需消費股面臨業績底部的確認，市場預期企業將更側重於成本控管與股東回報（股息與回購），防禦性高息股吸引力相對浮現。</li>
-        </ul>
-    </div>
-
-    <!-- 區塊 D -->
-    <div class="section">
-        <h2>D. 重點新聞來源追蹤與操作建議</h2>
-        <p><strong>今日影響市場最大之核心新聞來源媒體：</strong></p>
-        <ul>
-            <li><strong>CNBC / Yahoo Finance / MarketWatch：</strong> 提供了美股盤勢走弱、道瓊吐回年內漲幅及輝達下跌的第一手即時行情與深度分析。</li>
-            <li><strong>Reuters / Bloomberg / WSJ：</strong> 針對宏觀聯準會政策恐慌（Fed Angst）與批發通膨數據提供了關鍵的解讀。</li>
-        </ul>
-
-        <div class="highlight-box">
-            <h3 style="color: var(--accent-color); margin-bottom: 10px;">🛡️ 基金經理人今日操作策略與避險建議 (Actionable Advice)</h3>
-            <p><strong>1. 控制整體投資組合倉位：</strong> 鑑於美股科技股主導的回檔及「聯準會恐慌」情緒蔓延，建議將股票總倉位調降至中性偏防禦水準（約 50%-60%），保留充足現金以應對年底可能的流動性震盪。</p>
-            <p><strong>2. 避險與資產配置：</strong> 增加具備強現金流與高股息殖利率的防禦型板塊配置；適度配置美債或黃金等避險資產，以對沖股市估值壓縮帶來的風險。</p>
-            <p><strong>3. 港股操作叮嚀：</strong> 港股短線跟隨美股波動，切忌盲目追高。建議採取逢低分批佈局政策支持、基本面穩健的龍頭股，並嚴格設置停損點。</p>
-        </div>
-    </div>
-
-    <footer>
-        <p>&copy; 2026 專業投資基金經理報告. Confidential & Proprietary. All Rights Reserved.</p>
-    </footer>
-</div>
 
 </body>
 </html>
