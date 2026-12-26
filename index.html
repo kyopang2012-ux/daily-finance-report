@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>專業投資基金經理每日報告 - 2026年12月25日</title>
+    <title>專業投資基金經理每日報告 - 2026年12月26日</title>
     <style>
         :root {
-            --primary-bg: linear-gradient(135deg, #0a192f 0%, #172a45 100%);
-            --card-bg: rgba(23, 42, 69, 0.75);
+            --primary-dark: #0a192f;
+            --primary-medium: #172a45;
+            --accent-blue: #64ffda;
             --text-main: #e6f1ff;
             --text-muted: #8892b0;
-            --accent-color: #64ffda;
-            --accent-blue: #38bdf8;
+            --card-bg: rgba(23, 42, 69, 0.75);
             --border-color: rgba(100, 255, 218, 0.15);
         }
 
@@ -19,11 +19,11 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         }
 
         body {
-            background: var(--primary-bg);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #020c1b 0%, #0a192f 50%, #112240 100%);
             color: var(--text-main);
             min-height: 100vh;
             padding: 40px 20px;
@@ -43,51 +43,62 @@
             border-radius: 16px;
             backdrop-filter: blur(10px);
             border: 1px solid var(--border-color);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
         }
 
-        header h1 {
+        h1 {
             font-size: 2.2rem;
-            color: var(--accent-color);
+            color: var(--text-main);
             margin-bottom: 10px;
             letter-spacing: 1px;
+            background: linear-gradient(90deg, #ffffff, var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
-        header p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
+        .date-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(100, 255, 218, 0.1);
+            color: var(--accent-blue);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid rgba(100, 255, 218, 0.3);
         }
 
-        .section {
+        section {
             background: var(--card-bg);
             border-radius: 16px;
             padding: 30px;
             margin-bottom: 30px;
             backdrop-filter: blur(10px);
             border: 1px solid var(--border-color);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
         }
 
-        .section h2 {
-            font-size: 1.5rem;
+        h2 {
+            font-size: 1.4rem;
             color: var(--accent-blue);
             margin-bottom: 20px;
             padding-bottom: 10px;
-            border-bottom: 2px solid rgba(56, 189, 248, 0.2);
+            border-bottom: 1px solid var(--border-color);
             display: flex;
             align-items: center;
         }
 
-        p, li {
-            color: var(--text-main);
-            margin-bottom: 12px;
+        p {
+            color: var(--text-muted);
+            margin-bottom: 15px;
             font-size: 1rem;
         }
 
-        ul {
-            padding-left: 20px;
+        .highlight-text {
+            color: var(--text-main);
+            font-weight: 500;
         }
 
+        /* 表格樣式 */
         .table-container {
             overflow-x: auto;
             margin-top: 15px;
@@ -97,138 +108,165 @@
             width: 100%;
             border-collapse: collapse;
             text-align: left;
-            margin-top: 10px;
+            font-size: 0.95rem;
         }
 
         th, td {
-            padding: 15px;
-            border-bottom: 1px solid rgba(136, 146, 176, 0.2);
+            padding: 16px;
+            border-bottom: 1px solid rgba(136, 146, 176, 0.15);
         }
 
         th {
             background-color: rgba(10, 25, 47, 0.6);
-            color: var(--accent-color);
+            color: var(--accent-blue);
             font-weight: 600;
-        }
-
-        tr:hover {
-            background-color: rgba(56, 189, 248, 0.05);
-        }
-
-        .tag {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 6px;
+            text-transform: uppercase;
             font-size: 0.85rem;
-            font-weight: bold;
+            letter-spacing: 0.5px;
         }
 
-        .tag-us {
-            background-color: rgba(56, 189, 248, 0.2);
+        tr:hover td {
+            background-color: rgba(100, 255, 218, 0.03);
+        }
+
+        td {
+            color: var(--text-muted);
+        }
+
+        td.market-tag {
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        /* 清單樣式 */
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 12px;
+            color: var(--text-muted);
+        }
+
+        li::before {
+            content: "▪";
+            position: absolute;
+            left: 0;
             color: var(--accent-blue);
         }
 
-        .tag-hk {
-            background-color: rgba(100, 255, 218, 0.2);
-            color: var(--accent-color);
-        }
-
-        .highlight-box {
+        .advice-box {
             background: rgba(10, 25, 47, 0.5);
-            border-left: 4px solid var(--accent-color);
-            padding: 15px 20px;
-            margin: 15px 0;
+            border-left: 4px solid var(--accent-blue);
+            padding: 20px;
             border-radius: 0 8px 8px 0;
+            margin-top: 15px;
         }
 
         footer {
             text-align: center;
-            margin-top: 40px;
             color: var(--text-muted);
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            margin-top: 40px;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 15px 10px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            section {
+                padding: 20px;
+            }
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <header>
-        <h1>專業投資基金經理每日報告</h1>
-        <p>發布日期：2026年12月25日 | 華爾街量化與宏觀策略研究室</p>
-    </header>
+    <div class="container">
+        <!-- 標題區塊 -->
+        <header>
+            <h1>專業投資基金經理每日報告</h1>
+            <div class="date-badge">2026年12月26日</div>
+        </header>
 
-    <!-- 區塊 A -->
-    <div class="section">
-        <h2>A. 今日市場總結與宏觀經濟概述</h2>
-        <p>今日適逢聖誕節假期（2026年12月25日），全球主要資本市場（如美股、港股）交投清淡或處於休市狀態。然而，從宏觀數據與近期流動性動態來看，市場情緒維持謹慎樂觀。美國市場方面，根據 MarketWatch 與 CNBC 的最新數據追蹤，投資人正評估年底前的「聖誕老人rally」效應，科技股與AI基建相關供應鏈（如硬體與開源模型生態如 Ollama）持續受到機構關注。港股及亞洲市場則聚焦於年底結帳與流動性微調，整體波動率處於低檔，機構資金正提前佈局 2027 年的第一季策略。</p>
-    </div>
+        <!-- 區塊 A -->
+        <section>
+            <h2>區塊 A. 今日市場總結與宏觀經濟分析</h2>
+            <p>今日全球資本市場在年末假期交投清淡的背景下運行，市場情緒保持審慎樂觀。宏觀層面上，美國與亞洲主要市場正逐步消化全年的經濟數據與政策轉向預期。美股三大指數維持高檔震盪，投資人正密切關注年末結帳效應（Window Dressing）以及流動性變化。另一方面，A股與港股市場在經歷前期的政策調整後，資金正聚焦於具備長期成長潛力的硬科技與新能源領域（如固態電池產業鏈的最新突破）。整體而言，市場波動率處於相對低位，但在缺乏重大宏觀數據指引下，機構資金正進行年底的組合優化與防禦性布局。</p>
+        </section>
 
-    <!-- 區塊 B -->
-    <div class="section">
-        <h2>B. 重點財經新聞 / 經濟數據 / 重要會議追蹤</h2>
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>時間</th>
-                        <th>市場</th>
-                        <th>新聞 / 數據 / 會議內容</th>
-                        <th>影響 (基金經理點評)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2026-12-25</td>
-                        <td><span class="tag tag-us">美股</span></td>
-                        <td>CNBC / MarketWatch 追蹤：美國市場進入聖誕假期，資產配置維持年末平穩，交投量縮。</td>
-                        <td>假期效應導致流動性下降，短線無重大方向性突破，預期假期過後機構資金將重新歸隊。</td>
-                    </tr>
-                    <tr>
-                        <td>2026-12-25</td>
-                        <td><span class="tag tag-hk">港股 / A股</span></td>
-                        <td>企業供應鏈與科技動態：Dell 等大廠持續更新其企業級標準價目表與雲端整合方案；AI 開源模型（如 Ollama）普及化。</td>
-                        <td>科技基建與邊緣運算成本下降，有利於加速企業端 AI 落地，對相關科技硬體與軟體供應鏈為中長線利多。</td>
-                    </tr>
-                    <tr>
-                        <td>即時更新</td>
-                        <td><span class="tag tag-us">宏觀數據</span></td>
-                        <td>全球匯市與商品期貨（TradingView 數據）：美元指數高檔震盪，大宗商品與能源價格受年底供需影響持穩。</td>
-                        <td>匯率與商品價格平穩有助於壓抑通脹預期，為全球央行在 2027 年的貨幣政策轉向提供更多彈性空間。</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
+        <!-- 區塊 B -->
+        <section>
+            <h2>區塊 B. 最新重點財經新聞 / 經濟數據 / 重要會議</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>時間</th>
+                            <th>市場</th>
+                            <th>新聞 / 數據 / 會議內容</th>
+                            <th>影響 (基金經理點評)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>全日</td>
+                            <td class="market-tag">美股</td>
+                            <td>MarketWatch與Yahoo Finance指出，年末假期交投清淡，機構投資人聚焦資產配置微調。</td>
+                            <td>市場流動性收斂，短線易受個別大單影響出現技術性波動，建議保持觀望，不宜過度追高。</td>
+                        </tr>
+                        <tr>
+                            <td>盤中</td>
+                            <td class="market-tag">A股 / 港股</td>
+                            <td>新浪財經報導：寧德時代全固态電池技術迎來新進展，產業鏈設備與材料環節備受市場關注。</td>
+                            <td><span class="highlight-text">利好新能源與高端製造板块</span>。固態電池商業化加速，為疲弱的盤面注入結構性亮點，建議逢低佈局龍頭供應商。</td>
+                        </tr>
+                        <tr>
+                            <td>宏觀</td>
+                            <td class="market-tag">全球</td>
+                            <td>2026年度財政與稅收級距（Tax Brackets）調整方案進入實施倒數階段，市場評估其對消費者可支配所得之影響。</td>
+                            <td>中長期影響消費類股現金流預期，目前對盤面衝擊有限，屬於預期內之宏觀變數。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-    <!-- 區塊 C -->
-    <div class="section">
-        <h2>C. 2026年12月業績公佈與市場預期</h2>
-        <p>12月下旬至年底通常為企業財報空窗期，但市場正密切對焦即將到來的第四季財報季（Q4 Earnings Season）：</p>
-        <ul>
-            <li><strong>美股大型科技股：</strong> 市場預期在 AI 資本支出持續擴大的背景下，雲端巨頭與半導體供應鏈的營收指引將是檢驗 AI 商業化變現能力的關鍵指標。</li>
-            <li><strong>港股及中概股：</strong> 投資人正聚焦於內需零售、互聯網巨頭的年末銷售表現以及 2027 年業績預期修正。整體市場預期企業獲利將呈結構性分化，強者恆強格局持續。</li>
-        </ul>
-    </div>
-
-    <!-- 區塊 D -->
-    <div class="section">
-        <h2>D. 重點新聞來源追蹤與操作建議</h2>
-        <p><strong>今日核心關注媒體：</strong> 本報告綜合參考自 <strong>CNBC</strong>、<strong>MarketWatch</strong>、<strong>TradingView</strong> 以及市場即時數據庫之資訊流。</p>
-        
-        <div class="highlight-box">
-            <strong>基金經理人操作策略與避險建議 (Actionable Advice)：</strong>
-            <ul style="margin-top: 8px; margin-bottom: 0;">
-                <li><strong>保持流動性管理：</strong> 鑒於假期期間市場流動性較低，切忌盲目追高或重倉開立槓桿部位，以防突發地緣政治或流動性閃崩。</li>
-                <li><strong>長線佈局主線：</strong> 趁年底盤勢震盪整理，逢低吸納具有強健現金流與 AI 實際應用落地支撐的優質美股及港股科技巨頭。</li>
-                <li><strong>避險策略：</strong> 建議適度配置部分黃金或短天期美國公債，以對沖跨年期間可能出現的宏觀經濟數據變數與潛在市場波動。</li>
+        <!-- 區塊 C -->
+        <section>
+            <h2>區塊 C. 2026年12月港美股重點業績展望</h2>
+            <p>踏入2026年12月尾聲，財報季進入空窗期，但市場正提前對明年首季及全年財報預期進行定價：</p>
+            <ul>
+                <li><span class="highlight-text">美股科技巨頭（如 Apple, Microsoft, NVIDIA）</span>：市場預期在AI應用持續落地下，第四季財報將展現強勁的營收韌性，特別是資料中心與硬體升級的需求將成為焦點。</li>
+                <li><span class="highlight-text">港股及中資企業（如大型科技股與內需消費股）</span>：投資人正審視供應鏈成本控制與庫存消化情況，市場共識普遍趨向保守，靜待年報前的盈利預警或正面盈喜指引。</li>
             </ul>
-        </div>
-    </div>
+        </section>
 
-    <footer>
-        <p>&copy; 2026 華爾街專業投資基金經理報告. All Rights Reserved.</p>
-    </footer>
-</div>
+        <!-- 區塊 D -->
+        <section>
+            <h2>區塊 D. 重點新聞來源追蹤與操作建議</h2>
+            <p><span class="highlight-text">主要新聞來源媒體追蹤：</span> 本日市場資訊主要綜合自 <span class="highlight-text">Bloomberg, Reuters, WSJ, CNBC, 新浪財經, 智通財經</span> 等主流財經媒體，其中對於新能源技術突破與總體流動性的報導對盤面情緒指引最為顯著。</p>
+            
+            <div class="advice-box">
+                <h3 style="color: var(--accent-blue); margin-bottom: 10px; font-size: 1.1rem;">基金經理人實戰操作策略 (Actionable Advice)</h3>
+                <ul>
+                    <li><span class="highlight-text">倉位控制：</span> 年末假期期間流動性較差，建議將整體權益類持倉維持在中性水準（約 60%-70%），保留現金以應對新年伊始可能的市場變局。</li>
+                    <li><span class="highlight-text">產業配置：</span> 逢低配置具備政策與技術雙重支撐的科技創新標的（如A股固態電池、半導體設備鏈），避開受假期清淡交投影響的高風險投機股。</li>
+                    <li><span class="highlight-text">避險建議：</span> 由於總體經濟變數與地緣政治風險猶存，建議利用選擇權工具或配置部分優質固定收益資產與黃金，為投資組合做好下檔保護。</li>
+                </ul>
+            </div>
+        </section>
+
+        <footer>
+            <p>Disclaimer: 本報告僅供專業投資機構參考，不構成任何投資買賣要約。投資有風險，入市須謹慎。</p>
+        </footer>
+    </div>
 
 </body>
 </html>
