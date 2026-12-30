@@ -3,32 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>專業投資基金經理每日報告 - 2026年12月29日</title>
+    <title>專業投資基金經理每日報告 - 2026年12月30日</title>
     <style>
         :root {
-            --bg-primary: #0a1128;
-            --bg-secondary: #101f42;
-            --bg-card: rgba(16, 31, 66, 0.75);
-            --accent-glow: #38ef7d;
-            --accent-blue: #00f2fe;
-            --text-main: #e2e8f0;
-            --text-muted: #94a3b8;
-            --border-color: rgba(255, 255, 255, 0.1);
+            --primary-dark: #0a192f;
+            --primary-main: #172a45;
+            --accent-blue: #64ffda;
+            --text-light: #e6f1ff;
+            --text-muted: #8892b0;
+            --card-bg: rgba(23, 42, 69, 0.75);
+            --border-color: rgba(100, 255, 218, 0.15);
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         }
 
         body {
-            background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
-            color: var(--text-main);
-            min-height: 100vh;
-            padding: 40px 20px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #020c1b 0%, #0a192f 50%, #172a45 100%);
+            color: var(--text-light);
             line-height: 1.6;
+            padding: 40px 20px;
+            min-height: 100vh;
         }
 
         .container {
@@ -40,19 +39,21 @@
             text-align: center;
             margin-bottom: 40px;
             padding: 30px;
-            background: var(--bg-card);
+            background: var(--card-bg);
             border-radius: 16px;
-            backdrop-filter: blur(12px);
+            backdrop-filter: blur(10px);
             border: 1px solid var(--border-color);
             box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
         }
 
         header h1 {
             font-size: 2.2rem;
-            background: linear-gradient(90deg, var(--accent-blue), var(--accent-glow));
+            color: var(--text-light);
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #ffffff, var(--accent-blue));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin-bottom: 10px;
         }
 
         header p {
@@ -60,28 +61,35 @@
             font-size: 1.1rem;
         }
 
-        .section-card {
-            background: var(--bg-card);
+        .section {
+            background: var(--card-bg);
             border-radius: 16px;
-            backdrop-filter: blur(12px);
-            border: 1px solid var(--border-color);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
             padding: 30px;
             margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: transform 0.3s ease;
         }
 
-        .section-card h2 {
+        .section:hover {
+            border-color: rgba(100, 255, 218, 0.3);
+        }
+
+        h2 {
             font-size: 1.5rem;
             color: var(--accent-blue);
             margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--border-color);
             display: flex;
             align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid rgba(100, 255, 218, 0.2);
+            padding-bottom: 10px;
         }
 
         p, li {
-            color: var(--text-main);
+            color: var(--text-muted);
+            font-size: 1rem;
             margin-bottom: 12px;
         }
 
@@ -89,8 +97,12 @@
             padding-left: 20px;
         }
 
-        /* 表格樣式 */
+        strong {
+            color: var(--text-light);
+        }
+
         .table-container {
+            width: 100%;
             overflow-x: auto;
             margin-top: 15px;
         }
@@ -104,119 +116,169 @@
 
         th, td {
             padding: 15px;
-            border-bottom: 1px solid var(--border-color);
+            border-bottom: 1px solid rgba(136, 146, 176, 0.15);
         }
 
         th {
-            background: rgba(0, 242, 254, 0.1);
+            background-color: rgba(10, 25, 47, 0.8);
             color: var(--accent-blue);
             font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
         }
 
-        tr:hover {
-            background: rgba(255, 255, 255, 0.02);
+        tr:hover td {
+            background-color: rgba(100, 255, 218, 0.03);
+            color: var(--text-light);
         }
 
         .badge {
             display: inline-block;
             padding: 4px 10px;
             border-radius: 20px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 600;
         }
 
         .badge-us {
-            background: rgba(0, 242, 254, 0.15);
-            color: #00f2fe;
+            background-color: rgba(0, 123, 255, 0.2);
+            color: #61b8ff;
+            border: 1px solid rgba(0, 123, 255, 0.4);
         }
 
         .badge-hk {
-            background: rgba(56, 239, 125, 0.15);
-            color: #38ef7d;
+            background-color: rgba(255, 77, 79, 0.2);
+            color: #ff7875;
+            border: 1px solid rgba(255, 77, 79, 0.4);
         }
 
-        .highlight-box {
-            background: rgba(0, 0, 0, 0.2);
-            border-left: 4px solid var(--accent-glow);
-            padding: 15px;
-            border-radius: 0 8px 8px 0;
+        .sources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
             margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        .source-card {
+            background: rgba(10, 25, 47, 0.5);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(136, 146, 176, 0.1);
+        }
+
+        .source-card span {
+            color: var(--accent-blue);
+            font-weight: 600;
+        }
+
+        .strategy-box {
+            background: linear-gradient(135deg, rgba(10, 25, 47, 0.9) 0%, rgba(23, 42, 69, 0.9) 100%);
+            border-left: 4px solid var(--accent-blue);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 20px;
+        }
+
+        .strategy-box h3 {
+            color: var(--text-light);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <header>
-        <h1>專業投資基金經理每日報告</h1>
-        <p>2026年12月29日 | 華爾街量化與宏觀策略研究室</p>
-    </header>
+    <div class="container">
+        
+        <!-- 標題區塊 -->
+        <header>
+            <h1>專業投資基金經理每日報告</h1>
+            <p>報告日期：2026年12月30日 | 首席投資總監暨基金經理團隊</p>
+        </header>
 
-    <!-- 區塊 A -->
-    <section class="section-card">
-        <h2>區塊 A. 今日市場總結與宏觀分析</h2>
-        <p>今日全球金融市場交投情緒轉趨審慎中帶有結構性亮點。從美股與全球市場概況來看（依據 CNBC、MarketWatch 與 Yahoo Finance 追蹤），年底前的結帳效應與流動性收緊使大盤指數波動受限，但科技與資安防禦板塊展現出強韌的抗跌能力。在港股與A股市場方面（綜合東方财富网與雪球即時資訊），今日盤面焦點明顯集中在科技安全領域，如抗量子密码、AI安全及網路安全等概念指數領漲，顯示資金正高度聚焦於具備政策護城河與前瞻技術的稀缺標的。</p>
-        <div class="highlight-box">
-            <strong>基金經理點評：</strong> 年底假期期間市場交投清淡，但政策與技術面題材（特別是資安與AI基礎建設）持續獲得資金青睞。宏觀面上，投資人正密切評估跨年後的流動性變化與企業財測指引。
+        <!-- 區塊 A -->
+        <div class="section">
+            <h2>A. 今日市場總結與宏觀分析</h2>
+            <p>截至2026年12月30日，全球金融市場進入年末收官階段，市場整體情緒展現出審慎樂觀的態勢。美股方面，三大指數在假期交投較為清淡的背景下維持高位震盪，科技股與大型指數ETF持續受到資金配置，反映出機構投資者在年底前的季底與年末窗飾效應（Window Dressing）。宏觀經濟面上，市場持續消化此前美國中期選舉後政策走向、通膨數據回落的趨勢，以及聯準會（Fed）未來的降息路徑預期。</p>
+            <p>在亞洲與大中華市場方面， A股市場展現出強韌的承接力道，特別是四季度以來寬基ETF累計淨流入突破萬億元大關，顯示國家隊及長線資金持續透過指數化產品護盤並布局核心資產。港股市場則緊密聯動內地政策面與流動性變化，在年底封關前夕交投平穩，資金正為2027年首季的春季躁動行情進行戰術性建倉。</p>
         </div>
-    </section>
 
-    <!-- 區塊 B -->
-    <section class="section-card">
-        <h2>區塊 B. 今日重點財經新聞 / 經濟數據 / 重要會議追蹤</h2>
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>時間</th>
-                        <th>市場</th>
-                        <th>新聞 / 數據 / 會議內容</th>
-                        <th>影響（基金經理點評）</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>12/29 午間</td>
-                        <td><span class="badge badge-hk">A股/港股</span></td>
-                        <td>Wind抗量子密碼、AI安全、網路安全等指數持續領漲，飛天诚信、奇安信、永信至誠等個股表現強勢。</td>
-                        <td>資金對國家級資安與前沿科技的佈局加深，短期內相關概念股具備高度題材性與賺錢效應。</td>
-                    </tr>
-                    <tr>
-                        <td>即時更新</td>
-                        <td><span class="badge badge-us">美股</span></td>
-                        <td>CNBC與MarketWatch持續監測全球總體經濟指標、債市殖利率與商品市場波動。</td>
-                        <td>年底長假效應導致成交量縮，大型機構多採取觀望態度，盤勢以個股表現為主。</td>
-                    </tr>
-                </tbody>
-            </table>
+        <!-- 區塊 B -->
+        <div class="section">
+            <h2>B. 重點財經新聞、經濟數據與重要會議</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>時間</th>
+                            <th>市場</th>
+                            <th>新聞/數據/會議內容</th>
+                            <th>影響 (基金經理點評)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>即時更新</td>
+                            <td><span class="badge badge-us">美股</span></td>
+                            <td>年末機構資金動向：MarketWatch與CNBC指出市場焦點集中於年末指數結算與ETF資產再平衡。</td>
+                            <td>交投清淡但權重股抗跌，機構傾向鎖定年度獲利，防範尾部風險。</td>
+                        </tr>
+                        <tr>
+                            <td>即時更新</td>
+                            <td><span class="badge badge-hk">A股/港股</span></td>
+                            <td>資金流向數據：四季度以來寬基ETF累計淨流入正式突破人民幣1萬億元（新浪財經/東方財富報導）。</td>
+                            <td>長線資金堅決逢低吸納，對A/港股估值底部形成強力支撐，奠定2027年多頭基礎。</td>
+                        </tr>
+                        <tr>
+                            <td>全天候監控</td>
+                            <td><span class="badge badge-us">環球宏觀</span></td>
+                            <td>2026年度總結與2027展望：市場聚焦政治格局演變（如美國中期選舉後續效應）及地緣政治風險評估。</td>
+                            <td>宏觀變數逐漸被市場定價，投資組合需保留適度彈性以應對明年一月宏觀數據密集發布期。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
-    </section>
 
-    <!-- 區塊 C -->
-    <section class="section-card">
-        <h2>區塊 C. 2026年12月港美股業績期前瞻與預期</h2>
-        <p>正值 2026 年 12 月底，本月企業財報與業績發布進入尾聲與跨年展望期。綜合各大財經終端數據：</p>
-        <ul>
-            <li><strong>美股焦點：</strong> 大型科技股與零售巨頭正陸續消化第四季銷售數據，市場預期在通膨放緩背景下，企業毛利率將成為檢驗股價是否過熱的核心指標。</li>
-            <li><strong>港股焦點：</strong> 港股及內地企業正針對全年財政年度進行最後衝刺，市場高度關注科技與新經濟板塊的營運現金流改善情況以及明年一季度的訂單能見度。</li>
-        </ul>
-        <div class="highlight-box">
-            <strong>市場預期：</strong> 由於時值年終，企業業績公佈較為清淡，法人機構目光已提前轉向 2027 年一季度的盈利預測與宏觀指引。
+        <!-- 區塊 C -->
+        <div class="section">
+            <h2>C. 2026年12月業績公佈與預期追蹤</h2>
+            <p>踏入2026年12月尾聲，適逢財報空窗期與跨年交替之際，美股與港股上市公司正進入第三季財報季的尾聲及第四季業績的預告期。本月重點追蹤方向如下：</p>
+            <ul>
+                <li><strong>美股科技與零售巨頭（跨年展望）：</strong> 儘管12月下旬企業財報發布較少，但市場高度關注零售板塊在年末假期購物季（Holiday Shopping Season）後的銷售數據，這將直接左右2027年1月企業第四季財報的市場預期。</li>
+                <li><strong>港股及中概股企業：</strong> 港股部分非自然財年結算公司陸續進行業績披露準備。市場預期在內需與科技政策支持下，企業盈利已逐步走出谷底，機構正密切審視庫存去化與現金流改善狀況，作為明年首季選股的核心依據。</li>
+            </ul>
         </div>
-    </section>
 
-    <!-- 區塊 D -->
-    <section class="section-card">
-        <h2>區塊 D. 新聞來源追蹤與今日操作策略</h2>
-        <p><strong>今日核心資訊參考來源：</strong> CNBC、MarketWatch、Yahoo Finance、東方財富網、雪球。</p>
-        <p style="margin-top: 15px;"><strong>基金經理具體操作策略與避險建議 (Actionable Advice)：</strong></p>
-        <ul>
-            <li><strong>動態配置：</strong> 鑒於年底流動性較低，建議投資人切勿盲目追高，應將資金重心轉向具備確定性成長的板塊（如AI安全、網路安全及抗量子密碼等政策紅利受惠股）。</li>
-            <li><strong>倉位控管：</strong> 維持中性倉位（建議總資產之 50% - 60%），保留適度現金以應對跨年後可能出現的機構資金重新配置潮。</li>
-            <li><strong>避險策略：</strong> 利用期權或黃金等防禦性資產對沖年底假期期間可能發生的突發地緣政治或宏觀數據風險。</li>
-        </ul>
-    </section>
-</div>
+        <!-- 區塊 D -->
+        <div class="section">
+            <h2>D. 新聞來源追蹤與操作建議</h2>
+            <p>本日報告綜合評析引用之主要權威財經媒體來源包含：<strong>Bloomberg、Reuters、WSJ、CNBC、FT、新浪財經、東方財富網、同花順財經、英為財情</strong>等。</p>
+            
+            <div class="strategy-box">
+                <h3>基金經理人操作策略與避險建議 (Actionable Advice)</h3>
+                <ul>
+                    <li><strong>戰術配置（美股）：</strong> 年末交投清淡，切勿過度追高槓桿。建議維持核心成長股與防禦型板塊（如醫療、必需消費品）的均衡配置，利用假期波動進行部位微調。</li>
+                    <li><strong>戰術配置（港股/A股）：</strong> 鑑於寬基ETF持續錄得萬億級別淨流入，指數下檔支撐極強。建議採取「逢低布局核心紅利資產 + 分批建倉優質科技成長股」的槓鈴策略。</li>
+                    <li><strong>避險建議：</strong> 由於2027年1月將迎來新一輪美國非農就業數據、CPI通膨報告以及企業財報季，市場波動率（VIX）可能在新年開市後迅速回升。建議投資組合保持 10%-15% 的現金流或配置適量黃金/短端美債作動態避險，以應對開年之初的流動性重新定價風險。</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 華爾街專業投資基金經理團隊. 本報告僅供內部專業投資參考，不構成直接之法律或財務買賣邀約。</p>
+        </footer>
+
+    </div>
 
 </body>
 </html>
